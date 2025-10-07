@@ -265,17 +265,18 @@ footer {
 
     .main-section .wrapper {
         padding: 30px 20px 40px 20px ;
+        gap: 40px;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 
     .main-title {
-        font-weight: 400;
+        font-size: 36px;
         /* 📍 Размер шрифта */
     }
 
     .about-section .wrapper,
     .info-wrapper {
-        padding: 50px 0px ;
+        gap: 50px ;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 }
